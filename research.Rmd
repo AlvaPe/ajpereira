@@ -7,7 +7,6 @@ title: "Research"
 #    url: https://example.com/norajones
 #    affiliation: Spacely Sprockets
 #    affiliation_url: https://example.com/spacelysprokets
-date: "`r Sys.Date()`"
 output: distill::distill_article
 ---
 
@@ -15,7 +14,7 @@ output: distill::distill_article
 knitr::opts_chunk$set(echo = FALSE)
 ```
 
-**Peer-reviewed papers** 
+## Peer-reviewed papers
 
 Baker, Melissa; **Pereira Filho**, A.J.; Galipeau, Thomas; & Friesen, Amanda. (2025) Affective Language in the Most Important Issues of the 2019 and 2021 Canadian Election Studies. *International Journal of Public Opinion Research*, 37 (2), edaf012,
 <a href="https://doi.org/10.1093/ijpor/edaf012" target = "_blank">[Available here]</a> 
@@ -30,20 +29,20 @@ Vidigal, Robert; & **Pereira Filho**, A.J. (2017). Educação e conhecimento pol
 
 ***
 
-**Peer-reviewed reports**
+## Peer-reviewed reports
 
 **Pereira Filho**, A.J.; & Stephenson, Laura. (2024) The 2019 Canadian Election Study: A Mode Comparison in Electoral Studies. *C-Dem Report*. <a href="https://ir.lib.uwo.ca/c-dem_workingpapers/12/" target = "_blank">[Available here]</a>
 
 
 ***
 
-**Book chapters**
+## Book chapters
 
 Masson, Pedro; & **Pereira Filho**, A.J. (2021). Opiniao Publica. In *Guia Brasileiro de Analise de Dados* (pp. 231-251). ENAP. <a href="https://repositorio.enap.gov.br/bitstream/1/6039/1/Guia%20BR%20de%20Ana%CC%81lise%20de%20Dados.pdf" target = "_blank">[eBook]</a>
 
 ***
 
-**Other Publications**
+## Other publications
 
 Stephenson, Laura; McGregor, Michael; & **Pereira Filho**, A.J. Can swapping leader really change election outcomes?. November, 2025. Commentary (non-peer-reviewed). <a href="https://policyoptions.irpp.org/2025/11/leader-swap/" target = "_blank">[Policy Options]</a> 
 

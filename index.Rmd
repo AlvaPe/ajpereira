@@ -3,13 +3,13 @@ title: "Alvaro J. Pereira Filho"
 image: "alvaro.jpg"
 links:
   - label: '<i class="fab fa-google"></i> Google Scholar'
-    url: 'https://scholar.google.com/citations?user=GNRbR0QAAAAJ&hl=pt-BR&oi=ao target = "_blank"'
+    url: 'https://scholar.google.com/citations?user=GNRbR0QAAAAJ&hl=pt-BR&oi=ao'
   - label: '<i class="fab fa-twitter"></i> Twitter'
-    url: 'https://twitter.com/Alvarojpereiraf target = "_blank"'
+    url: 'https://twitter.com/Alvarojpereiraf'
   - label: '<i class="fab fa-github"></i> GitHub'
-    url: 'https://github.com/AlvaPe target = "_blank"'
+    url: 'https://github.com/AlvaPe'
   - label: '<i class="fas fa-envelope"></i> Email'
-    url: 'mailto:aperei65@uwo.ca target = "_blank"'
+    url: 'mailto:aperei65@uwo.ca'
 output:
   postcards::trestles
 site: distill::distill_website  
@@ -17,6 +17,10 @@ site: distill::distill_website
  
 # Welcome!
 
-I am a SSHRC postdoctoral fellow at Université du Québec à Montréal (UQAM). My research centers on how elites and masses are linked in democratic systems. My work is situated at the intersection between migrant integration, civic attitudes, party strategies, and democratic governance. Currently, I study migrants’ policy preferences and political support. My dissertation proposes a new model of partisanship that connects party appeals (elite targeting) to partisan identity (psychological attachment to a party). I actively collaborate with scholars from various disciplines, including public administration and sociology.
+I am a SSHRC postdoctoral fellow at Université du Québec à Montréal (UQAM). My research examines how elites and masses are linked in democratic systems, with a focus on migrant integration, civic attitudes, party strategies, and democratic governance.
+
+My current work examines migrants’ policy preferences and political support. My dissertation proposes a model of partisanship that connects party appeals to partisan identity.
+
+I collaborate with scholars across disciplines, including public administration and sociology. My work has been published in **International Journal of Public Opinion Research** and **Electoral Studies**.
 
 My work has been featured in *International Journal of Public Opinion Research* and *Electoral Studies*. 
